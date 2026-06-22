@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Employee</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1>Edit Employee</h1>
+
+<form action="/employees/update/<%= employee._id %>" method="POST">
+
+    <label>Name:</label><br>
+    <input type="text" name="employeeName" value="<%= employee.employeeName %>" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" value="<%= employee.email %>" required><br><br>
+
+    <label>Department:</label><br>
+    <input type="text" name="department" value="<%= employee.department %>" required><br><br>
+
+    <label>Salary:</label><br>
+    <input type="number" name="salary" value="<%= employee.salary %>" required><br><br>
+
+    <label>Experience:</label><br>
+    <input type="number" name="experience" value="<%= employee.experience %>" required><br><br>
+
+    <button type="submit">Update</button>
+
+</form>
+
+</body>
+</html>
